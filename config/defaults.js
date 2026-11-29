@@ -1,0 +1,2 @@
+window.DEFAULT_MAPS = [{"id": "ocean", "name": "Océano original", "image": null}];
+window.DEFAULT_SETTINGS = {"map": "ocean", "catalog": "default", "catalogs": [{"id": "default", "name": "Criaturas originales", "file": "config/creatures.json"}], "mapsFile": "config/maps.json", "options": {"speed": 1, "names": true, "bubbles": true, "schools": true, "predators": true, "shadows": true, "lighting": true, "autoFeed": false, "dragEnabled": true}};

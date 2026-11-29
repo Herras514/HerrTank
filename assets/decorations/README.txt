@@ -1,0 +1,1 @@
+Coloca aquí imágenes PNG/SVG/JPG externas. Selecciona su ruta desde Recursos gráficos. Los originales ausentes no se incluyen; consulta config/art.json. Los dibujos procedurales de respaldo se conservan en js/*/*_bak.js y js/ecosystem_bak.js.

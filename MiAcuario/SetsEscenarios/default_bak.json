@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "map": {
+    "id": "ocean",
+    "name": "Océano original",
+    "image": null
+  },
+  "options": {
+    "speed": 1,
+    "names": true,
+    "bubbles": true,
+    "schools": true,
+    "predators": true,
+    "shadows": true,
+    "lighting": true,
+    "autoFeed": false,
+    "dragEnabled": true,
+    "speciesAI": true,
+    "glassTapEnabled": true
+  },
+  "creatures": [
+    {
+      "id": "1795970715946",
+      "name": "Tralalerin",
+      "type": "shark",
+      "image": "MiAcuario/MisPeces/Tralalerin.webp",
+      "size": 250,
+      "speed": 1,
+      "headLeft": false,
+      "enabled": true,
+      "hostile": true,
+      "territorial": true
+    },
+    {
+      "id": "1795970809103",
+      "name": "Constantino II",
+      "type": "shark",
+      "image": "MiAcuario/MisPeces/Constantino II.webp",
+      "size": 250,
+      "speed": 1,
+      "headLeft": false,
+      "enabled": true,
+      "hostile": true,
+      "territorial": true
+    }
+  ],
+  "scenery": {
+    "sand": true,
+    "algae": true,
+    "rays": true,
+    "sound": false,
+    "items": [
+      {
+        "type": "chest",
+        "x": 0.2,
+        "y": 0.91,
+        "layer": "front",
+        "size": 75,
+        "image": ""
+      },
+      {
+        "type": "clam",
+        "x": 0.72,
+        "y": 0.92,
+        "layer": "front",
+        "size": 60,
+        "image": ""
+      },
+      {
+        "type": "skull",
+        "x": 0.48,
+        "y": 0.91,
+        "layer": "back",
+        "size": 65,
+        "image": ""
+      },
+      {
+        "type": "coral",
+        "x": 0.84,
+        "y": 0.91,
+        "layer": "back",
+        "size": 90,
+        "image": ""
+      },
+      {
+        "type": "wreck",
+        "x": 0.09,
+        "y": 0.88,
+        "layer": "back",
+        "size": 120,
+        "image": ""
+      }
+    ],
+    "algaeBack": true,
+    "algaeFront": true,
+    "plants": [
+      {
+        "layer": "back",
+        "x": 0.08,
+        "y": 0.84,
+        "height": 0.15,
+        "image": "assets/decorations/algae/kelp.png"
+      },
+      {
+        "layer": "back",
+        "x": 0.29,
+        "y": 0.85,
+        "height": 0.13,
+        "image": "assets/decorations/algae/grass.png"
+      },
+      {
+        "layer": "back",
+        "x": 0.52,
+        "y": 0.84,
+        "height": 0.19,
+        "image": "assets/decorations/algae/ribbon.png"
+      },
+      {
+        "layer": "back",
+        "x": 0.76,
+        "y": 0.85,
+        "height": 0.15,
+        "image": "assets/decorations/algae/kelp.png"
+      },
+      {
+        "layer": "back",
+        "x": 0.94,
+        "y": 0.84,
+        "height": 0.13,
+        "image": "assets/decorations/algae/grass.png"
+      },
+      {
+        "layer": "front",
+        "x": 0.03,
+        "y": 0.96,
+        "height": 0.26,
+        "image": "assets/decorations/algae/ribbon.png"
+      },
+      {
+        "layer": "front",
+        "x": 0.22,
+        "y": 0.95,
+        "height": 0.21,
+        "image": "assets/decorations/algae/grass.png"
+      },
+      {
+        "layer": "front",
+        "x": 0.63,
+        "y": 0.97,
+        "height": 0.29,
+        "image": "assets/decorations/algae/kelp.png"
+      },
+      {
+        "layer": "front",
+        "x": 0.91,
+        "y": 0.96,
+        "height": 0.24,
+        "image": "assets/decorations/algae/ribbon.png"
+      }
+    ]
+  },
+  "life": {
+    "residents": {
+      "snail": 1,
+      "shrimp": 3,
+      "hermit": 2,
+      "seastar": 2,
+      "eel": 1,
+      "nativefish": 5
+    },
+    "renew": true,
+    "renewSeconds": 180,
+    "interval": 1440,
+    "events": {
+      "whale": {
+        "label": "Ballena",
+        "duration": 24,
+        "random": false,
+        "permanent": false
+      },
+      "diver": {
+        "label": "Buzo",
+        "duration": 28,
+        "random": false,
+        "permanent": false
+      },
+      "night": {
+        "label": "Luz de luna",
+        "duration": 60,
+        "random": false,
+        "permanent": false
+      },
+      "ghost": {
+        "label": "Fantasma",
+        "duration": 26,
+        "random": false,
+        "permanent": false
+      },
+      "ghostship": {
+        "label": "Barco fantasma",
+        "duration": 34,
+        "random": false,
+        "permanent": false
+      },
+      "sleigh": {
+        "label": "Trineo",
+        "duration": 28,
+        "random": false,
+        "permanent": false
+      },
+      "balloons": {
+        "label": "Pez con globos",
+        "duration": 26,
+        "random": false,
+        "permanent": false
+      },
+      "seaturtle": {
+        "label": "Tortuga marina",
+        "duration": 26,
+        "random": false,
+        "permanent": false
+      },
+      "referee": {
+        "label": "Árbitro",
+        "duration": 24,
+        "random": false,
+        "permanent": false
+      },
+      "rollingball": {
+        "label": "Balón",
+        "duration": 14,
+        "random": false,
+        "permanent": false
+      },
+      "cyclist": {
+        "label": "Ciclista",
+        "duration": 26,
+        "random": false,
+        "permanent": false
+      },
+      "peloton": {
+        "label": "Pelotón",
+        "duration": 20,
+        "random": false,
+        "permanent": false
+      },
+      "flypast": {
+        "label": "Avión",
+        "duration": 18,
+        "random": false,
+        "permanent": false
+      },
+      "roadsterflight": {
+        "label": "Automóvil volador",
+        "duration": 14,
+        "random": false,
+        "permanent": false
+      },
+      "fishplane": {
+        "label": "Pez avión",
+        "duration": 24,
+        "random": false,
+        "permanent": false
+      },
+      "blockray": {
+        "label": "Raya de bloques",
+        "duration": 26,
+        "random": false,
+        "permanent": false
+      },
+      "crackerschool": {
+        "label": "Cardumen de galletas",
+        "duration": 24,
+        "random": false,
+        "permanent": false
+      },
+      "numberparade": {
+        "label": "Desfile de números",
+        "duration": 26,
+        "random": false,
+        "permanent": false
+      }
+    }
+  },
+  "art": {
+    "events": {
+      "whale": {
+        "image": "",
+        "height": 100,
+        "mode": "original"
+      },
+      "diver": {
+        "image": "",
+        "height": 100,
+        "mode": "original"
+      },
+      "night": {
+        "image": "",
+        "height": 100,
+        "mode": "original"
+      },
+      "ghost": {
+        "image": "",
+        "height": 150,
+        "mode": "original"
+      },
+      "ghostship": {
+        "image": "",
+        "height": 230,
+        "mode": "original"
+      },
+      "sleigh": {
+        "image": "",
+        "height": 150,
+        "mode": "original"
+      },
+      "balloons": {
+        "image": "",
+        "height": 220,
+        "mode": "original"
+      },
+      "seaturtle": {
+        "image": "",
+        "height": 130,
+        "mode": "original"
+      },
+      "referee": {
+        "image": "",
+        "height": 160,
+        "mode": "original"
+      },
+      "rollingball": {
+        "image": "",
+        "height": 70,
+        "mode": "original"
+      },
+      "cyclist": {
+        "image": "",
+        "height": 170,
+        "mode": "original"
+      },
+      "peloton": {
+        "image": "",
+        "height": 190,
+        "mode": "original"
+      },
+      "flypast": {
+        "image": "",
+        "height": 110,
+        "mode": "original"
+      },
+      "roadsterflight": {
+        "image": "",
+        "height": 90,
+        "mode": "original"
+      },
+      "fishplane": {
+        "image": "",
+        "height": 150,
+        "mode": "original"
+      },
+      "blockray": {
+        "image": "",
+        "height": 150,
+        "mode": "original"
+      },
+      "crackerschool": {
+        "image": "",
+        "height": 130,
+        "mode": "original"
+      },
+      "numberparade": {
+        "image": "",
+        "height": 170,
+        "mode": "original"
+      }
+    },
+    "residents": {
+      "snail": {
+        "image": "",
+        "mode": "original"
+      },
+      "shrimp": {
+        "image": "",
+        "mode": "original"
+      },
+      "hermit": {
+        "image": "",
+        "mode": "original"
+      },
+      "seastar": {
+        "image": "",
+        "mode": "original"
+      },
+      "eel": {
+        "image": "",
+        "mode": "original"
+      },
+      "nativefish": {
+        "image": "",
+        "mode": "original"
+      }
+    },
+    "school": {
+      "image": "",
+      "mode": "original"
+    }
+  }
+}

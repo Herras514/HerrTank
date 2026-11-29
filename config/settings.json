@@ -1,0 +1,42 @@
+{
+  "map": "ocean",
+  "catalog": "default",
+  "catalogs": [
+    {
+      "id": "default",
+      "name": "Criaturas originales",
+      "file": "config/creatures.json"
+    },
+    {
+      "id": "sharks2026",
+      "name": "Sharks 2026",
+      "file": "MiAcuario/SetsPeces/Sharks2026.json"
+    }
+  ],
+  "mapsFile": "config/maps.json",
+  "options": {
+    "speed": 1,
+    "names": true,
+    "bubbles": true,
+    "schools": true,
+    "predators": true,
+    "shadows": true,
+    "lighting": true,
+    "autoFeed": false,
+    "dragEnabled": true,
+    "speciesAI": true,
+    "glassTapEnabled": true
+  },
+  "scenes": [
+    {
+      "id": "demo",
+      "name": "Escenario original",
+      "file": "config/scenery.json"
+    },
+    {
+      "id": "default",
+      "name": "Mi escenario",
+      "file": "MiAcuario/SetsEscenarios/default.json"
+    }
+  ]
+}

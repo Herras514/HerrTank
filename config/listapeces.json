@@ -1,0 +1,12 @@
+[
+  {
+    "id": "default",
+    "name": "Criaturas originales",
+    "file": "config/creatures.json"
+  },
+  {
+    "id": "sharks2026",
+    "name": "Sharks 2026",
+    "file": "MiAcuario/SetsPeces/Sharks2026.json"
+  }
+]

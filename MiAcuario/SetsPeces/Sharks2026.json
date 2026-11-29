@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1795970715946",
+    "name": "Tralalerin",
+    "type": "shark",
+	"image": "MiAcuario/MisPeces/Tralalerin.webp",
+    "size": 250,
+    "speed": 1,
+    "headLeft": false,
+    "enabled": true,
+    "hostile": true,
+    "territorial": true
+  },
+  {
+    "id": "1795970809103",
+    "name": "Constantino II",
+    "type": "shark",
+	"image": "MiAcuario/MisPeces/Constantino II.webp",
+    "size": 250,
+    "speed": 1,
+    "headLeft": false,
+    "enabled": true,
+    "hostile": true,
+    "territorial": true
+  }
+]

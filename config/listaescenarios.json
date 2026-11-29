@@ -1,0 +1,12 @@
+[
+  {
+    "id": "demo",
+    "name": "Demo original",
+    "file": "config/default.json"
+  },
+  {
+    "id": "default",
+    "name": "Mi escenario",
+    "file": "MiAcuario/SetsEscenarios/default.json"
+  }
+]

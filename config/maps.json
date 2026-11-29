@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ocean",
+    "name": "Océano original",
+    "image": null
+  },
+  {
+    "id": "anomali",
+    "name": "Anomalía",
+    "image": "MiAcuario/MisFondos/anomali.webp",
+    "thumb": "MiAcuario/MisFondos/anomali-thumb.webp"
+  },
+  {
+    "id": "blocklagoon",
+    "name": "Laguna de bloques",
+    "image": "MiAcuario/MisFondos/blocklagoon.webp",
+    "thumb": "MiAcuario/MisFondos/blocklagoon-thumb.webp"
+  },
+  {
+    "id": "carniva",
+    "name": "Carnaval",
+    "image": "MiAcuario/MisFondos/carniva.webp",
+    "thumb": "MiAcuario/MisFondos/carnival-thumb.webp"
+  },
+  {
+    "id": "reptile",
+    "name": "Reptiles",
+    "image": "MiAcuario/MisFondos/reptile.webp",
+    "thumb": "MiAcuario/MisFondos/reptile-thumb.webp"
+  },
+  {
+    "id": "sixseven",
+    "name": "Six Seven",
+    "image": "MiAcuario/MisFondos/sixseven.webp",
+    "thumb": "MiAcuario/MisFondos/sixseven-thumb.webp"
+  },
+  {
+    "id": "halloween",
+    "name": "Halloween",
+    "image": "MiAcuario/MisFondos/halloween.webp",
+    "thumb": "MiAcuario/MisFondos/halloween-thumb.webp"
+  },
+  {
+    "id": "navidad",
+    "name": "Navidad",
+    "image": "MiAcuario/MisFondos/navidad.webp",
+    "thumb": "MiAcuario/MisFondos/christmas-thumb.webp"
+  },
+  {
+    "id": "shipwreck",
+    "name": "Naufragio",
+    "image": "MiAcuario/MisFondos/shipwreck.webp",
+    "thumb": "MiAcuario/MisFondos/shipwreck-thumb.webp"
+  },
+  {
+    "id": "snack",
+    "name": "Snack",
+    "image": "MiAcuario/MisFondos/snack.webp",
+    "thumb": "MiAcuario/MisFondos/snack-thumb.webp"
+  },
+  {
+    "id": "football",
+    "name": "Fútbol",
+    "image": "MiAcuario/MisFondos/football.webp",
+    "thumb": "MiAcuario/MisFondos/football-thumb.webp"
+  },
+  {
+    "id": "cycling",
+    "name": "Ciclismo",
+    "image": "MiAcuario/MisFondos/cycling.webp",
+    "thumb": "MiAcuario/MisFondos/cycling-thumb.webp"
+  }
+]

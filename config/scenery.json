@@ -1,0 +1,115 @@
+{
+  "sand": true,
+  "algae": true,
+  "rays": true,
+  "sound": false,
+  "items": [
+    {
+      "type": "chest",
+      "x": 0.2,
+      "y": 0.91,
+      "layer": "front",
+      "size": 75,
+      "image": ""
+    },
+    {
+      "type": "clam",
+      "x": 0.72,
+      "y": 0.92,
+      "layer": "front",
+      "size": 60,
+      "image": ""
+    },
+    {
+      "type": "skull",
+      "x": 0.48,
+      "y": 0.91,
+      "layer": "back",
+      "size": 65,
+      "image": ""
+    },
+    {
+      "type": "coral",
+      "x": 0.84,
+      "y": 0.91,
+      "layer": "back",
+      "size": 90,
+      "image": ""
+    },
+    {
+      "type": "wreck",
+      "x": 0.09,
+      "y": 0.88,
+      "layer": "back",
+      "size": 120,
+      "image": ""
+    }
+  ],
+  "algaeBack": true,
+  "algaeFront": true,
+  "plants": [
+    {
+      "layer": "back",
+      "x": 0.08,
+      "y": 0.84,
+      "height": 0.15,
+      "image": "assets/decorations/algae/kelp.png"
+    },
+    {
+      "layer": "back",
+      "x": 0.29,
+      "y": 0.85,
+      "height": 0.13,
+      "image": "assets/decorations/algae/grass.png"
+    },
+    {
+      "layer": "back",
+      "x": 0.52,
+      "y": 0.84,
+      "height": 0.19,
+      "image": "assets/decorations/algae/ribbon.png"
+    },
+    {
+      "layer": "back",
+      "x": 0.76,
+      "y": 0.85,
+      "height": 0.15,
+      "image": "assets/decorations/algae/kelp.png"
+    },
+    {
+      "layer": "back",
+      "x": 0.94,
+      "y": 0.84,
+      "height": 0.13,
+      "image": "assets/decorations/algae/grass.png"
+    },
+    {
+      "layer": "front",
+      "x": 0.03,
+      "y": 0.96,
+      "height": 0.26,
+      "image": "assets/decorations/algae/ribbon.png"
+    },
+    {
+      "layer": "front",
+      "x": 0.22,
+      "y": 0.95,
+      "height": 0.21,
+      "image": "assets/decorations/algae/grass.png"
+    },
+    {
+      "layer": "front",
+      "x": 0.63,
+      "y": 0.97,
+      "height": 0.29,
+      "image": "assets/decorations/algae/kelp.png"
+    },
+    {
+      "layer": "front",
+      "x": 0.91,
+      "y": 0.96,
+      "height": 0.24,
+      "image": "assets/decorations/algae/ribbon.png"
+    }
+  ]
+}
